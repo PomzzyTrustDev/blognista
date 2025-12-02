@@ -52,6 +52,10 @@ header .fa-times {
     justify-content: center;
     right: 100%;
     transition: .5s;
+<<<<<<< HEAD
+=======
+    z-index: 1;
+>>>>>>> 11258249fa52989883bf8568df2504abef8cbed4
 
  
 }
@@ -85,6 +89,10 @@ header .fa-search {
     top: 100%;
     padding: 40px;
     transition: 0.5s;
+<<<<<<< HEAD
+=======
+    z-index: 1;
+>>>>>>> 11258249fa52989883bf8568df2504abef8cbed4
     
 
 
